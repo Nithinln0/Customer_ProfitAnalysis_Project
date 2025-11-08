@@ -29,7 +29,7 @@ Customer_ProfitAnalysis_Project/
 
 ⚙️ Installation Guide
 Step 1: Clone the Repository
-git clone https://github.com/yourusername/Customer_ProfitAnalysis_Project.git
+git clone [https://github.com/yourusername/Customer_ProfitAnalysis_Project.git](https://github.com/Nithinln0/Customer_ProfitAnalysis_Project)
 
 cd Customer_ProfitAnalysis_Project
 
