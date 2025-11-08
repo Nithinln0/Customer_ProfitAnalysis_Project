@@ -7,23 +7,30 @@ It focuses on cleaning raw telecom data, transforming it into structured insight
 🏗️ Project Structure
 Customer_ProfitAnalysis_Project/
 │
+
 ├── dataset/
-│   └── customer_profitability.csv
+
+  │   └── customer_profitability.csv
 │
+
 ├── data_cleaning_script/
-│   └── Cleaning.py
+  │   └── Cleaning.py
 │
+
 ├── reports/
-│   └── (Power BI reports or visualizations go here)
+  │   └── (Power BI reports or visualizations go here)
 │
+
 ├── testing/
-│   └── testing_script.py
+ │   └── testing_script.py
 │
+
 └── requirements.txt
 
 ⚙️ Installation Guide
 Step 1: Clone the Repository
 git clone https://github.com/yourusername/Customer_ProfitAnalysis_Project.git
+
 cd Customer_ProfitAnalysis_Project
 
 Step 2: Set Up a Virtual Environment
